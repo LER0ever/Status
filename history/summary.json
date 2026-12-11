@@ -189,7 +189,7 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Sourcegraph-logo.png",
     "slug": "dev-source-graph-rongyi-io",
     "status": "down",
-    "uptime": "76.48%",
+    "uptime": "76.47%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -524,7 +524,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2026-12-11": 691,
+      "2026-12-11": 889,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -616,11 +616,11 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Google-logo.png",
     "slug": "email-g-suite-rongyi-io-inbound",
     "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "99.05%",
-    "uptimeWeek": "84.09%",
-    "uptimeMonth": "87.46%",
-    "uptimeYear": "98.87%",
+    "uptime": "99.77%",
+    "uptimeDay": "85.31%",
+    "uptimeWeek": "82.13%",
+    "uptimeMonth": "87.01%",
+    "uptimeYear": "98.84%",
     "time": 16,
     "timeDay": 2,
     "timeWeek": 16,
@@ -647,7 +647,7 @@
       "2026-12-05": 181,
       "2026-12-07": 695,
       "2026-12-09": 571,
-      "2026-12-11": 14
+      "2026-12-11": 211
     }
   },
   {
@@ -674,11 +674,11 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/FM-logo.png",
     "slug": "email-fastmail-rongyi-xyz-inbound",
     "status": "down",
-    "uptime": "99.75%",
-    "uptimeDay": "99.25%",
-    "uptimeWeek": "84.46%",
-    "uptimeMonth": "87.72%",
-    "uptimeYear": "98.90%",
+    "uptime": "99.74%",
+    "uptimeDay": "85.51%",
+    "uptimeWeek": "82.49%",
+    "uptimeMonth": "87.27%",
+    "uptimeYear": "98.86%",
     "time": 40,
     "timeDay": 9,
     "timeWeek": 40,
@@ -704,7 +704,7 @@
       "2026-12-05": 177,
       "2026-12-07": 691,
       "2026-12-09": 566,
-      "2026-12-11": 11
+      "2026-12-11": 209
     }
   },
   {
@@ -732,10 +732,10 @@
     "slug": "email-relay-bounce-r-rongyi-xyz",
     "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "99.50%",
-    "uptimeWeek": "84.65%",
-    "uptimeMonth": "87.89%",
-    "uptimeYear": "98.92%",
+    "uptimeDay": "85.76%",
+    "uptimeWeek": "82.69%",
+    "uptimeMonth": "87.44%",
+    "uptimeYear": "98.88%",
     "time": 122,
     "timeDay": 96,
     "timeWeek": 126,
@@ -760,7 +760,7 @@
       "2026-12-05": 172,
       "2026-12-07": 687,
       "2026-12-09": 562,
-      "2026-12-11": 7
+      "2026-12-11": 205
     }
   }
 ]
