@@ -524,7 +524,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2026-12-11": 889,
+      "2026-12-11": 946,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -615,15 +615,15 @@
     "url": "aspmx.l.google.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Google-logo.png",
     "slug": "email-g-suite-rongyi-io-inbound",
-    "status": "down",
+    "status": "up",
     "uptime": "99.77%",
-    "uptimeDay": "85.31%",
-    "uptimeWeek": "82.13%",
-    "uptimeMonth": "87.01%",
-    "uptimeYear": "98.84%",
+    "uptimeDay": "81.88%",
+    "uptimeWeek": "81.66%",
+    "uptimeMonth": "86.90%",
+    "uptimeYear": "98.83%",
     "time": 16,
-    "timeDay": 2,
-    "timeWeek": 16,
+    "timeDay": 12,
+    "timeWeek": 17,
     "timeMonth": 14,
     "timeYear": 16,
     "dailyMinutesDown": {
@@ -647,7 +647,7 @@
       "2026-12-05": 181,
       "2026-12-07": 695,
       "2026-12-09": 571,
-      "2026-12-11": 211
+      "2026-12-11": 261
     }
   },
   {
@@ -673,14 +673,14 @@
     "url": "in1-smtp.messagingengine.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/FM-logo.png",
     "slug": "email-fastmail-rongyi-xyz-inbound",
-    "status": "down",
+    "status": "up",
     "uptime": "99.74%",
-    "uptimeDay": "85.51%",
-    "uptimeWeek": "82.49%",
-    "uptimeMonth": "87.27%",
-    "uptimeYear": "98.86%",
+    "uptimeDay": "82.16%",
+    "uptimeWeek": "82.02%",
+    "uptimeMonth": "87.15%",
+    "uptimeYear": "98.85%",
     "time": 40,
-    "timeDay": 9,
+    "timeDay": 22,
     "timeWeek": 40,
     "timeMonth": 40,
     "timeYear": 41,
@@ -704,7 +704,7 @@
       "2026-12-05": 177,
       "2026-12-07": 691,
       "2026-12-09": 566,
-      "2026-12-11": 209
+      "2026-12-11": 257
     }
   },
   {
@@ -730,14 +730,14 @@
     "url": "mx1.simplelogin.co",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Simplelogin-logo.png",
     "slug": "email-relay-bounce-r-rongyi-xyz",
-    "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "85.76%",
-    "uptimeWeek": "82.69%",
-    "uptimeMonth": "87.44%",
-    "uptimeYear": "98.88%",
+    "status": "up",
+    "uptime": "99.77%",
+    "uptimeDay": "82.44%",
+    "uptimeWeek": "82.22%",
+    "uptimeMonth": "87.33%",
+    "uptimeYear": "98.87%",
     "time": 122,
-    "timeDay": 96,
+    "timeDay": 108,
     "timeWeek": 126,
     "timeMonth": 124,
     "timeYear": 123,
@@ -760,7 +760,7 @@
       "2026-12-05": 172,
       "2026-12-07": 687,
       "2026-12-09": 562,
-      "2026-12-11": 205
+      "2026-12-11": 253
     }
   }
 ]
