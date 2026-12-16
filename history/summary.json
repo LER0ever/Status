@@ -137,7 +137,7 @@
     "timeDay": 1216,
     "timeWeek": 1247,
     "timeMonth": 1335,
-    "timeYear": 792,
+    "timeYear": 791,
     "dailyMinutesDown": {
       "2026-02-20": 16
     }
@@ -189,7 +189,7 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Sourcegraph-logo.png",
     "slug": "dev-source-graph-rongyi-io",
     "status": "down",
-    "uptime": "76.26%",
+    "uptime": "76.25%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -519,7 +519,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2026-12-16": 428,
+      "2026-12-16": 702,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -616,11 +616,11 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Google-logo.png",
     "slug": "email-g-suite-rongyi-io-inbound",
     "status": "down",
-    "uptime": "99.71%",
-    "uptimeDay": "99.01%",
+    "uptime": "99.70%",
+    "uptimeDay": "79.98%",
     "uptimeWeek": "78.71%",
-    "uptimeMonth": "85.27%",
-    "uptimeYear": "98.54%",
+    "uptimeMonth": "85.24%",
+    "uptimeYear": "98.49%",
     "time": 16,
     "timeDay": 16,
     "timeWeek": 13,
@@ -651,7 +651,7 @@
       "2026-12-13": 561,
       "2026-12-12": 32,
       "2026-12-14": 873,
-      "2026-12-16": 14
+      "2026-12-16": 288
     }
   },
   {
@@ -678,15 +678,15 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/FM-logo.png",
     "slug": "email-fastmail-rongyi-xyz-inbound",
     "status": "down",
-    "uptime": "99.68%",
-    "uptimeDay": "99.21%",
+    "uptime": "99.67%",
+    "uptimeDay": "80.19%",
     "uptimeWeek": "78.87%",
-    "uptimeMonth": "85.53%",
-    "uptimeYear": "98.57%",
+    "uptimeMonth": "85.49%",
+    "uptimeYear": "98.52%",
     "time": 40,
     "timeDay": 51,
     "timeWeek": 29,
-    "timeMonth": 38,
+    "timeMonth": 39,
     "timeYear": 41,
     "dailyMinutesDown": {
       "2026-02-23": 18,
@@ -712,7 +712,7 @@
       "2026-12-13": 561,
       "2026-12-12": 27,
       "2026-12-14": 869,
-      "2026-12-16": 11
+      "2026-12-16": 285
     }
   },
   {
@@ -739,15 +739,15 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Simplelogin-logo.png",
     "slug": "email-relay-bounce-r-rongyi-xyz",
     "status": "down",
-    "uptime": "99.72%",
-    "uptimeDay": "99.45%",
+    "uptime": "99.71%",
+    "uptimeDay": "80.45%",
     "uptimeWeek": "79.03%",
-    "uptimeMonth": "85.70%",
-    "uptimeYear": "98.59%",
+    "uptimeMonth": "85.67%",
+    "uptimeYear": "98.54%",
     "time": 122,
     "timeDay": 124,
     "timeWeek": 111,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 123,
     "dailyMinutesDown": {
       "2026-11-03": 116,
@@ -772,7 +772,7 @@
       "2026-12-13": 561,
       "2026-12-12": 23,
       "2026-12-14": 864,
-      "2026-12-16": 8
+      "2026-12-16": 282
     }
   }
 ]
