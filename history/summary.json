@@ -13,7 +13,7 @@
     "time": 631,
     "timeDay": 553,
     "timeWeek": 561,
-    "timeMonth": 516,
+    "timeMonth": 517,
     "timeYear": 635,
     "dailyMinutesDown": {
       "2026-02-11": 18,
@@ -41,7 +41,7 @@
     "time": 286,
     "timeDay": 338,
     "timeWeek": 272,
-    "timeMonth": 260,
+    "timeMonth": 261,
     "timeYear": 286,
     "dailyMinutesDown": {
       "2026-02-11": 18,
@@ -68,7 +68,7 @@
     "time": 171,
     "timeDay": 199,
     "timeWeek": 169,
-    "timeMonth": 174,
+    "timeMonth": 175,
     "timeYear": 169,
     "dailyMinutesDown": {
       "2026-02-20": 16
@@ -108,7 +108,7 @@
     "time": 568,
     "timeDay": 934,
     "timeWeek": 913,
-    "timeMonth": 864,
+    "timeMonth": 874,
     "timeYear": 570,
     "dailyMinutesDown": {
       "2026-02-11": 18,
@@ -136,8 +136,8 @@
     "time": 794,
     "timeDay": 1566,
     "timeWeek": 1327,
-    "timeMonth": 1352,
-    "timeYear": 792,
+    "timeMonth": 1349,
+    "timeYear": 791,
     "dailyMinutesDown": {
       "2026-02-20": 16
     }
@@ -156,7 +156,7 @@
     "time": 637,
     "timeDay": 559,
     "timeWeek": 568,
-    "timeMonth": 573,
+    "timeMonth": 576,
     "timeYear": 632,
     "dailyMinutesDown": {
       "2026-04-10": 21,
@@ -179,7 +179,7 @@
     "time": 524,
     "timeDay": 491,
     "timeWeek": 473,
-    "timeMonth": 501,
+    "timeMonth": 500,
     "timeYear": 523,
     "dailyMinutesDown": {}
   },
@@ -197,7 +197,7 @@
     "time": 543,
     "timeDay": 308,
     "timeWeek": 310,
-    "timeMonth": 324,
+    "timeMonth": 322,
     "timeYear": 538,
     "dailyMinutesDown": {
       "2026-10-31": 448,
@@ -518,7 +518,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2026-12-17": 904,
+      "2026-12-17": 997,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -581,7 +581,7 @@
     "time": 252,
     "timeDay": 254,
     "timeWeek": 207,
-    "timeMonth": 247,
+    "timeMonth": 246,
     "timeYear": 252,
     "dailyMinutesDown": {
       "2026-04-10": 18
@@ -601,7 +601,7 @@
     "time": 506,
     "timeDay": 513,
     "timeWeek": 438,
-    "timeMonth": 467,
+    "timeMonth": 468,
     "timeYear": 507,
     "dailyMinutesDown": {
       "2026-02-20": 19,
@@ -615,15 +615,15 @@
     "url": "aspmx.l.google.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Google-logo.png",
     "slug": "email-g-suite-rongyi-io-inbound",
-    "status": "down",
+    "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "83.34%",
-    "uptimeWeek": "75.64%",
+    "uptimeDay": "83.82%",
+    "uptimeWeek": "74.78%",
     "uptimeMonth": "85.44%",
-    "uptimeYear": "98.41%",
+    "uptimeYear": "98.39%",
     "time": 16,
-    "timeDay": 12,
-    "timeWeek": 13,
+    "timeDay": 14,
+    "timeWeek": 14,
     "timeMonth": 14,
     "timeYear": 16,
     "dailyMinutesDown": {
@@ -652,7 +652,7 @@
       "2026-12-12": 32,
       "2026-12-14": 873,
       "2026-12-16": 641,
-      "2026-12-17": 88
+      "2026-12-17": 174
     }
   },
   {
@@ -678,16 +678,16 @@
     "url": "in1-smtp.messagingengine.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/FM-logo.png",
     "slug": "email-fastmail-rongyi-xyz-inbound",
-    "status": "down",
+    "status": "up",
     "uptime": "99.65%",
-    "uptimeDay": "83.91%",
-    "uptimeWeek": "75.87%",
-    "uptimeMonth": "85.71%",
-    "uptimeYear": "98.44%",
+    "uptimeDay": "84.47%",
+    "uptimeWeek": "75.02%",
+    "uptimeMonth": "85.70%",
+    "uptimeYear": "98.42%",
     "time": 41,
-    "timeDay": 27,
+    "timeDay": 29,
     "timeWeek": 29,
-    "timeMonth": 39,
+    "timeMonth": 38,
     "timeYear": 41,
     "dailyMinutesDown": {
       "2026-02-23": 18,
@@ -714,7 +714,7 @@
       "2026-12-12": 27,
       "2026-12-14": 869,
       "2026-12-16": 633,
-      "2026-12-17": 85
+      "2026-12-17": 170
     }
   },
   {
@@ -731,7 +731,7 @@
     "time": 40,
     "timeDay": 40,
     "timeWeek": 35,
-    "timeMonth": 44,
+    "timeMonth": 43,
     "timeYear": 41,
     "dailyMinutesDown": {}
   },
@@ -740,14 +740,14 @@
     "url": "mx1.simplelogin.co",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Simplelogin-logo.png",
     "slug": "email-relay-bounce-r-rongyi-xyz",
-    "status": "down",
+    "status": "up",
     "uptime": "99.69%",
-    "uptimeDay": "84.47%",
-    "uptimeWeek": "76.10%",
-    "uptimeMonth": "85.90%",
-    "uptimeYear": "98.46%",
+    "uptimeDay": "85.07%",
+    "uptimeWeek": "75.27%",
+    "uptimeMonth": "85.88%",
+    "uptimeYear": "98.44%",
     "time": 123,
-    "timeDay": 147,
+    "timeDay": 141,
     "timeWeek": 123,
     "timeMonth": 124,
     "timeYear": 123,
@@ -775,7 +775,7 @@
       "2026-12-12": 23,
       "2026-12-14": 864,
       "2026-12-16": 625,
-      "2026-12-17": 82
+      "2026-12-17": 166
     }
   }
 ]
