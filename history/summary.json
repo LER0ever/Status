@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.34%",
     "time": 631,
-    "timeDay": 541,
-    "timeWeek": 562,
-    "timeMonth": 523,
+    "timeDay": 553,
+    "timeWeek": 553,
+    "timeMonth": 520,
     "timeYear": 635,
     "dailyMinutesDown": {
       "2026-02-11": 18,
@@ -39,7 +39,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.36%",
     "time": 286,
-    "timeDay": 220,
+    "timeDay": 237,
     "timeWeek": 259,
     "timeMonth": 259,
     "timeYear": 286,
@@ -68,7 +68,7 @@
     "time": 171,
     "timeDay": 196,
     "timeWeek": 189,
-    "timeMonth": 178,
+    "timeMonth": 175,
     "timeYear": 168,
     "dailyMinutesDown": {
       "2026-02-20": 16
@@ -88,7 +88,7 @@
     "time": 165,
     "timeDay": 189,
     "timeWeek": 190,
-    "timeMonth": 159,
+    "timeMonth": 158,
     "timeYear": 165,
     "dailyMinutesDown": {
       "2026-02-20": 16
@@ -189,7 +189,7 @@
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Sourcegraph-logo.png",
     "slug": "dev-source-graph-rongyi-io",
     "status": "down",
-    "uptime": "76.16%",
+    "uptime": "76.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -517,7 +517,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2026-12-18": 889,
+      "2026-12-18": 961,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -615,14 +615,14 @@
     "url": "aspmx.l.google.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Google-logo.png",
     "slug": "email-g-suite-rongyi-io-inbound",
-    "status": "down",
+    "status": "up",
     "uptime": "99.67%",
-    "uptimeDay": "78.94%",
-    "uptimeWeek": "74.87%",
-    "uptimeMonth": "85.62%",
-    "uptimeYear": "98.35%",
+    "uptimeDay": "79.54%",
+    "uptimeWeek": "74.73%",
+    "uptimeMonth": "85.47%",
+    "uptimeYear": "98.34%",
     "time": 16,
-    "timeDay": 18,
+    "timeDay": 19,
     "timeWeek": 15,
     "timeMonth": 14,
     "timeYear": 16,
@@ -653,7 +653,7 @@
       "2026-12-14": 873,
       "2026-12-16": 641,
       "2026-12-17": 361,
-      "2026-12-18": 16
+      "2026-12-18": 80
     }
   },
   {
@@ -679,15 +679,15 @@
     "url": "in1-smtp.messagingengine.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/FM-logo.png",
     "slug": "email-fastmail-rongyi-xyz-inbound",
-    "status": "down",
+    "status": "up",
     "uptime": "99.64%",
-    "uptimeDay": "79.61%",
-    "uptimeWeek": "75.15%",
-    "uptimeMonth": "85.89%",
-    "uptimeYear": "98.38%",
+    "uptimeDay": "80.23%",
+    "uptimeWeek": "75.01%",
+    "uptimeMonth": "85.75%",
+    "uptimeYear": "98.37%",
     "time": 41,
-    "timeDay": 52,
-    "timeWeek": 37,
+    "timeDay": 55,
+    "timeWeek": 39,
     "timeMonth": 41,
     "timeYear": 41,
     "dailyMinutesDown": {
@@ -716,7 +716,7 @@
       "2026-12-14": 869,
       "2026-12-16": 633,
       "2026-12-17": 353,
-      "2026-12-18": 13
+      "2026-12-18": 75
     }
   },
   {
@@ -731,7 +731,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 40,
-    "timeDay": 63,
+    "timeDay": 61,
     "timeWeek": 46,
     "timeMonth": 45,
     "timeYear": 40,
@@ -742,15 +742,15 @@
     "url": "mx1.simplelogin.co",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Simplelogin-logo.png",
     "slug": "email-relay-bounce-r-rongyi-xyz",
-    "status": "down",
+    "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "80.42%",
-    "uptimeWeek": "75.44%",
-    "uptimeMonth": "86.08%",
-    "uptimeYear": "98.41%",
+    "uptimeDay": "80.83%",
+    "uptimeWeek": "75.30%",
+    "uptimeMonth": "85.94%",
+    "uptimeYear": "98.40%",
     "time": 123,
-    "timeDay": 134,
-    "timeWeek": 128,
+    "timeDay": 137,
+    "timeWeek": 129,
     "timeMonth": 127,
     "timeYear": 123,
     "dailyMinutesDown": {
@@ -778,7 +778,7 @@
       "2026-12-14": 864,
       "2026-12-16": 625,
       "2026-12-17": 345,
-      "2026-12-18": 10
+      "2026-12-18": 71
     }
   }
 ]
