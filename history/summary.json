@@ -512,7 +512,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2026-12-23": 1278,
+      "2026-12-23": 1310,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -615,11 +615,11 @@
     "url": "aspmx.l.google.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Google-logo.png",
     "slug": "email-g-suite-rongyi-io-inbound",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "67.40%",
-    "uptimeWeek": "77.58%",
-    "uptimeMonth": "82.55%",
+    "uptimeDay": "65.79%",
+    "uptimeWeek": "77.35%",
+    "uptimeMonth": "82.49%",
     "uptimeYear": "98.00%",
     "time": 16,
     "timeDay": 10,
@@ -658,7 +658,7 @@
       "2026-12-20": 315,
       "2026-12-21": 400,
       "2026-12-22": 400,
-      "2026-12-23": 469
+      "2026-12-23": 492
     }
   },
   {
@@ -684,15 +684,15 @@
     "url": "in1-smtp.messagingengine.com",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/FM-logo.png",
     "slug": "email-fastmail-rongyi-xyz-inbound",
-    "status": "down",
-    "uptime": "99.57%",
-    "uptimeDay": "67.88%",
-    "uptimeWeek": "78.41%",
-    "uptimeMonth": "82.97%",
+    "status": "up",
+    "uptime": "99.56%",
+    "uptimeDay": "66.36%",
+    "uptimeWeek": "78.19%",
+    "uptimeMonth": "82.92%",
     "uptimeYear": "98.04%",
     "time": 41,
-    "timeDay": 32,
-    "timeWeek": 41,
+    "timeDay": 44,
+    "timeWeek": 42,
     "timeMonth": 38,
     "timeYear": 41,
     "dailyMinutesDown": {
@@ -726,7 +726,7 @@
       "2026-12-20": 276,
       "2026-12-21": 392,
       "2026-12-22": 396,
-      "2026-12-23": 462
+      "2026-12-23": 484
     }
   },
   {
@@ -752,15 +752,15 @@
     "url": "mx1.simplelogin.co",
     "icon": "https://raw.githubusercontent.com/LER0ever/Status/master/assets/Simplelogin-logo.png",
     "slug": "email-relay-bounce-r-rongyi-xyz",
-    "status": "down",
+    "status": "up",
     "uptime": "99.62%",
-    "uptimeDay": "68.40%",
-    "uptimeWeek": "78.93%",
-    "uptimeMonth": "83.24%",
+    "uptimeDay": "66.92%",
+    "uptimeWeek": "78.72%",
+    "uptimeMonth": "83.19%",
     "uptimeYear": "98.07%",
     "time": 123,
-    "timeDay": 117,
-    "timeWeek": 125,
+    "timeDay": 127,
+    "timeWeek": 126,
     "timeMonth": 125,
     "timeYear": 123,
     "dailyMinutesDown": {
@@ -793,7 +793,7 @@
       "2026-12-20": 268,
       "2026-12-21": 384,
       "2026-12-22": 392,
-      "2026-12-23": 455
+      "2026-12-23": 476
     }
   }
 ]
